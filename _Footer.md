@@ -1,0 +1,1 @@
+Thank you for visiting our wiki. Please consider leaving a ⭐! :D
