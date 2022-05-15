@@ -1,10 +1,10 @@
 <h1 align="center">Welcome to the About page!</h1>
 <h3 align="center">Here you can learn a bit more about our team and goal! ❤</h3>
 
-# Synopsis
+# 📋 Synopsis
 <p>This repository contains our take on the digitization of the board game "b00le0"! You can follow the installation guide to play the game.</p>
 
-# Our Team
+# 🧑 Our Team
 <table>
  <tr>
    <th>Name</th>
