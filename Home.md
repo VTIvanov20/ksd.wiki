@@ -1,7 +1,7 @@
 <h1 align="center">Welcome to the Banka KSD wiki!</h1>
 
 <p align="center">
-    <img src="https://github.com/VTIvanov20/banka-ksd/blob/main/res/img/logos/logo.png#gh-light-mode-only"/>
+    <img src="https://github.com/VTIvanov20/banka-ksd/blob/main/res/img/logos/logo-light.png#gh-light-mode-only"/>
 </p>
 
 <h2>Table of content</h2>
