@@ -1,0 +1,19 @@
+<h1 align="center">Welcome to the Conclusion page!</h1>
+<h3 align="center">Here you can learn a bit more about what we've learned! ❤</h3>
+
+# So what did we learn?
+## In short:
+- We had a total of 25 days to build up this project from the ground up with nothing but the ruleset and the initial design of the already implemented nand gate cards.
+
+## Now some real talk:
+You may be asking yourself: "How does one do that?"... <br>
+Well, the answer is hidden behind <a href="https://github.com/VTIvanov20/banka-ksd/commits/main">this screen</a> - our commit history. Here you can see how we've managed to finish this quite complex task. <br>
+Sadly, we only got to the second phase of the initial task - to implement two modes:
+<ol>
+<li>To implement a versus AI mode</li>
+<li>To implement an online match system</li>
+</ol>
+
+<hr>
+
+<h3 align="center">We hope that next time, when we have even more time and better organisation, we will have a project that is even better!</h3>
