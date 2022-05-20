@@ -3,7 +3,7 @@
 
 # 🤔 So what did we learn?
 ## ⏱ In short:
-- We had a total of 25 days to build up this project from the ground up with nothing but the ruleset and the initial design of the already implemented nand gate cards.
+- We had a total of 25 days to recreate this project from the ground up with nothing but the ruleset and the initial design of the already implemented nand gate cards.
 
 ## 🗃 Now some real talk:
 You may be asking yourself: "How does one do that?"... <br>
