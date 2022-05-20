@@ -7,7 +7,7 @@
 
 ## 🗃 Now some real talk:
 You may be asking yourself: "How does one do that?"... <br>
-Well, the answer is hidden behind <a href="https://github.com/VTIvanov20/banka-ksd/commits/main">this screen</a> - our commit history. Here you can see how we've managed to finish this quite complex task. <br>
+Well, the answer is <a href="https://github.com/VTIvanov20/banka-ksd/commits/main">this screen</a> - our commit history. Here you can see how we've managed to finish this quite complex task. <br>
 Sadly, we only got to the second phase of the initial task - to implement two modes:
 <ol>
 <li>To implement a versus AI mode</li>
